@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dagster Community Components</title>
-<meta name="description" content="Easily configure data ingestion, transformations, ML, and more with YAML.">
+<meta name="description" content="Streamline your data engineering workflows with our extensive library of reusable components, all without writing Python.">
 
 <script>try{var s=localStorage.getItem("site-theme");if(s==="light"||s==="dark")document.documentElement.setAttribute("data-theme",s)}catch(e){}</script>
 
@@ -115,16 +115,28 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
 
 
 <section class="hero"><div class="wrap">
-  <div class="eyebrow">Unlock the Power of Data Engineering</div>
-  <h1>1,461 Reusable Dagster Component Templates</h1>
-  <p class="lede">Easily configure data ingestion, transformations, ML, and more with YAML.</p>
+  <div class="eyebrow">Build with Ease</div>
+  <h1>1,461 YAML-configurable Components</h1>
+  <p class="lede">Streamline your data engineering workflows with our extensive library of reusable components, all without writing Python.</p>
   <div class="ctas"><a class="btn" href="https://github.com/eric-thomas-dagster/dagster-component-templates">Get Started</a><a class="btn ghost" href="https://dagster-component-ui.vercel.app">Component catalog</a></div>
   
 </div></section>
 <div class="wrap stats"><div class="stat center"><div class="v">1,638</div><div class="l">components in manifest.json</div></div><div class="stat center"><div class="v">2</div><div class="l">GitHub stars</div></div><div class="stat center"><div class="v">1</div><div class="l">forks</div></div></div>
 <section class="band"><div class="wrap center"><h2>Key Features</h2>
-  <div class="features" style="text-align:left"><div class="feature"><div class="icon">🔄</div><h3>Reusable Components</h3><p>Drop in pre-built components into your project without boilerplate Python code.</p></div><div class="feature"><div class="icon">⚙️</div><h3>YAML Configurable</h3><p>Configure all components using simple YAML files.</p></div><div class="feature"><div class="icon">📊</div><h3>Comprehensive Library</h3><p>Access a wide range of components for ingestion, transformations, ML, and integrations.</p></div><div class="feature"><div class="icon">🔍</div><h3>Asset Dependencies</h3><p>Easily declare asset dependencies and lineage in your data pipelines.</p></div><div class="feature"><div class="icon">📈</div><h3>Performance Optimized</h3><p>Precomputed schema snapshots for fast component discovery.</p></div></div></div></section>
-
+  <div class="features" style="text-align:left"><div class="feature"><div class="icon">🔄</div><h3>Reusable Components</h3><p>Drop in pre-built components into your project to accelerate development.</p></div><div class="feature"><div class="icon">⚙️</div><h3>YAML Configuration</h3><p>Configure components using simple YAML files, no Python required.</p></div><div class="feature"><div class="icon">📊</div><h3>Comprehensive Library</h3><p>Access a wide range of components for ingestion, transformation, ML, and more.</p></div><div class="feature"><div class="icon">🔍</div><h3>Asset Dependencies</h3><p>Easily declare asset dependencies and manage lineage within your workflows.</p></div><div class="feature"><div class="icon">📈</div><h3>Partitioning Support</h3><p>Built-in support for time-based partitioning for efficient data handling.</p></div></div></div></section>
+<section class="section"><div class="wrap narrow"><h2>What are Dagster Components?</h2><div class="prose"><p>Dagster components are reusable, YAML-configurable building blocks that package common data engineering patterns. Simply drop one into your project&#x27;s <code>defs/</code> folder and configure it in YAML.</p></div></div></section><section class="section"><div class="wrap narrow"><h2>Quick Start</h2><div class="prose"><ol>
+<li>Install Dagster: <code>pip install dagster</code></li>
+<li>Copy a component into your project: <code>cp -r assets/s3_to_database_asset/ my_project/defs/components/</code></li>
+<li>Configure in YAML:</li>
+</ol>
+<p>```yaml</p>
+<h2>defs/components/my_s3_ingest.yaml</h2>
+<p>type: dagster_community_components.S3ToDatabaseAssetComponent<br>attributes:<br>asset_name: raw_orders<br>database_url: ${DATABASE_URL}<br>table_name: raw_orders<br>```</p>
+<ol>
+<li>Load in definitions.py:</li>
+</ol>
+<p>```python<br>import dagster as dg<br>from pathlib import Path</p>
+<p>defs = dg.load_from_defs_folder(project_root=Path(__file__).parent)<br>```</p></div></div></section>
 
 <section class="band" id="signup"><div class="wrap">
   <div class="center"><h2>Get updates</h2><p class="lede">New components and walkthroughs, no spam.</p></div>
@@ -139,11 +151,11 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
   <p class="muted small" style="margin:10px 0 0">We only use your email to send project updates.</p></div>
   </div></form>
 </div></section>
-
-
+<section class="section"><div class="wrap narrow"><h2>Questions</h2><div class="faq"><details><summary>What is the license for this project?</summary><p>This project is licensed under the MIT License.</p></details><details><summary>How can I contribute to this project?</summary><p>See the CONTRIBUTING.md file for guidelines on how to add new components.</p></details></div></div></section>
+<div class="wrap"><div class="cta-band"><h2>Start Building with Dagster Components Today!</h2><p>Leverage our library of reusable components to streamline your data engineering tasks.</p><a class="btn" href="https://github.com/eric-thomas-dagster/dagster-component-templates">Explore Components</a></div></div>
 
 </main>
-<footer class="site-foot"><div class="wrap"><div>Built and rebuilt daily with Dagster. <a href="https://github.com/eric-thomas-dagster/dagster-component-templates">Source</a></div><div>Updated Dec 20, 2026</div></div></footer>
+<footer class="site-foot"><div class="wrap"><div>Built and rebuilt daily with Dagster. <a href="https://github.com/eric-thomas-dagster/dagster-component-templates">Source</a></div><div>Updated Dec 21, 2026</div></div></footer>
 
 
 <script>
